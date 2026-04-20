@@ -4,6 +4,11 @@ Working exploit scripts for all 10 vulnerabilities in the [OWASP Top 10 for Larg
 
 > Built by [Samson Ram](https://github.com/samram77-art) — AI Security Researcher | Bug Bounty Hunter
 
+[![CI](https://github.com/samram77-art/owasp-llm-top10/actions/workflows/ci.yml/badge.svg)](https://github.com/samram77-art/owasp-llm-top10/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
+![OWASP](https://img.shields.io/badge/OWASP-LLM%20Top%2010-red?style=flat)
+
 ---
 
 ## Vulnerability Coverage
